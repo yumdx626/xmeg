@@ -1,0 +1,18 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Mavjud klinika kolleksiyalari (o'zgarishsiz qoladi!)
+    match /clinic_doctors/{id} { allow read, write: if true; }
+    match /clinic_appointments/{id} { allow read, write: if true; }
+    match /clinic_chats/{id} { allow read, write: if true; }
+    match /clinic_patients/{id} { allow read, write: if true; }
+    match /clinic_pharmacies/{id} { allow read, write: if true; }
+    match /clinic_prescriptions/{id} { allow read, write: if true; }
+
+    // Yangi xmeg v3 real-time messenjer kolleksiyalari (klinikaga tegmaydi!)
+    match /xmeg_users/{id} { allow read, write: if true; }
+    match /xmeg_chats/{id} { allow read, write: if true; }
+    match /xmeg_messages/{id} { allow read, write: if true; }
+  }
+}
+
