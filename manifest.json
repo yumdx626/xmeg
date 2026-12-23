@@ -1,7 +1,7 @@
 {
   "name": "xmeg Messenger",
   "short_name": "xmeg",
-  "description": "Web Telegram uslubidagi tez va yengil web-messenjer (PWA)",
+  "description": "Real-time web messenjer (Firebase + PWA)",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0e1621",
